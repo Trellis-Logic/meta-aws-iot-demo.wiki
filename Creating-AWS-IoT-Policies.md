@@ -43,7 +43,7 @@ For SSH Secure Tunneling, you need only one policy.  Replace the variables in th
 
 2. Enter a policy name.  For this example we will use `iot-ssh-tunnel`
 
-3. Click the "JSON" button on the right side of the policy builder and copy the text above, substituted with your region and acccount id
+3. Click the "JSON" button on the right side of the policy builder and copy the text above, substituted with your region and account id
 
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/9328c3e9-6c85-4573-91bc-01c34b8f8824)
 
@@ -105,7 +105,7 @@ This policy supports the communication between AWS IoT Core and the jobs endpoin
 
 2. Enter a policy name.  For this example we will use `iot-aws-jobs`
 
-3. Click the "JSON" button on the right side of the policy builder and copy the text above, substituted with your region and acccount id
+3. Click the "JSON" button on the right side of the policy builder and copy the text above, substituted with your region and account id
 
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/9328c3e9-6c85-4573-91bc-01c34b8f8824)
 
@@ -113,8 +113,9 @@ This policy supports the communication between AWS IoT Core and the jobs endpoin
 
 ### IoT S3 Bucket Access (iot-s3-access-role-alias-policy)
 
-This policy provides read access to the S3 bucket used to deliver update files to your device.
+This policy provides read access to the S3 bucket used to deliver update files to your device.  It won't be useful until you complete the steps to [Create Policies for S3 access](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Creating-IAM-Policies-for-S3-bucket-access), however you can create the policy before you finish these steps.
 
+```
 {
   "Version": "2012-10-17",
   "Statement": {
@@ -123,14 +124,14 @@ This policy provides read access to the S3 bucket used to deliver update files t
     "Resource": "arn:aws:iot:${your-region}:${your-account-id}:rolealias/iot-s3-access-role-alias"
   }
 }
-
+```
 1. After substituting values in the template as described above, go to AWSIot->Security->Policies in the AWS Web Console and click "Create Policy"
 
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/e5c21036-60d8-4626-a699-7d98b93b1860)
 
 2. Enter a policy name.  For this example we will use `iot-s3-access-role-alias`
 
-3. Click the "JSON" button on the right side of the policy builder and copy the text above, substituted with your region and acccount id
+3. Click the "JSON" button on the right side of the policy builder and copy the text above, substituted with your region and account id
 
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/9328c3e9-6c85-4573-91bc-01c34b8f8824)
 
