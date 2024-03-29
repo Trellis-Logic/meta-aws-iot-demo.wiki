@@ -10,6 +10,7 @@ In the templates below, you need to replace `${your-region}` and `${your-account
 * `${your-account-id}` is the account ID listed under your username in the drop down menu at the top right of your AWS Web Console login.  Its shown there as a series of 4 digit numbers specified by `-`, for instance `1234-5678-9012`, however you'll enter below without the `-` values
 
 ## SSH Secure Tunneling
+### Tunnel topic access (iot-ssh-tunnel)
 
 For SSH Secure Tunneling, you need only one policy.  Replace the variables in the templates for region and account ID as discussed above.
 ```
