@@ -2,7 +2,7 @@
 
 You'll need an AWS Account, or you'll need to [create one](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Creating-your-AWS-Account) if you don't have one yet.
 
-# Overview
+# Steps
 In this example we'll create a thing in our AWS instance called `rpi-cu-demo`
 
 1. In your AWS Console, select "AWS IoT->Things->Manage Things"
