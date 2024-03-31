@@ -48,5 +48,11 @@ This page explains the steps to create a secure tunnel, after following setup st
 11. You should now see an interactive terminal like this:
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/3c2f00dd-29b5-4690-b317-588d508b02af)
 
+# Reconnecting to an existing tunnel
+
+The tunnel costs $1.00 to open.  It will remain open for 12 hours by default.  If you disconnect from the device or web console, use the "Generate new access tokens" button to restart a session
+
+![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/de1dc251-151e-416f-b526-c2fddf9032be)
+
 
 
