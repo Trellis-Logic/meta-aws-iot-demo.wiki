@@ -29,7 +29,15 @@ Once you've [Created Update Job Data and Templates](https://github.com/Trellis-L
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/f5eb965d-1ffc-43e9-a82e-26f009511546)
 
 
+# Verification
 
+1. On the device, you can verify the update job status using `journalctl --follow -u aws-iot-device-client`.  You should see content like this indicating the job has started.
 
+![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/b6ff13e1-eee9-4a72-b15c-a166b680cd0c)
 
+2. You can query the current update slot using `rauc status`.
+
+3. One minute after completion, the device should reboot.
+
+4. You should now see that the device is booted to the alternate slot using `rauc status`.
 
