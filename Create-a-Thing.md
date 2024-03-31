@@ -15,11 +15,25 @@ In this example we'll create a thing in our AWS instance called `rpi-cu-demo`
 3. Select "Next" to Create a single thing
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/3c56e9dd-9e0e-4614-bffe-58d6c25f7a5d)
 
-4. Enter the thing name and click Next
+4. Enter the thing name and click Next.  For this demo we will use `rpi-cu-demo`
 
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/236a1db5-94ca-4b2a-8a75-42fa99353954)
 
 5. Select "Auto Generate Certificate"
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/96966f83-c130-423c-bca3-97f344874b0c)
 
-6. If Creating your first "Thing" in this AWS Account you'll need to start by [Creating Policies for associated services](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Creating-AWS-IoT-Policies).  Otherwise you can select the policies already created in those steps.
+6. If Creating your first "Thing" in this AWS Account you'll need to start by [Creating Policies for associated services](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Creating-AWS-IoT-Policies).  Otherwise you can select the policies already created in those steps.  You can also attach these policies later after creating your "Thing"
+
+![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/b3f27126-bf79-4c6b-8411-a8ec47b03019)
+
+Click "Create Thing" to create the thing.
+
+7. In the following window, download the Device certificate, public key file, private key file, and Root CA 1 file.  Note that your browser may reject the download of the device certificate without additional steps.  Check your download status window in your browser if you don't see this file in your Downloads directory.
+
+![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/e2c2b583-5a73-4142-bf4e-3717a0064f05)
+
+8. Make a directory in your downloads folder with your thing name, in this case `rpi-cu-demo` and place the downloaded files inside.
+![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/caf598a8-7071-4a41-8202-4ff99c40fc33)
+
+9. Zip the directory to a zip file based on your thing name, in this case `rpi-cu-demo.zip`.  We'll use this with the [setup-device-certs.sh](https://github.com/Trellis-Logic/meta-aws-iot-demo/blob/main/scripts/setup-device-certs.sh) script in a later step after the initial boot of the device.
+
