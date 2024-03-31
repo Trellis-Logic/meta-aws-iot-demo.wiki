@@ -98,7 +98,8 @@ Next we will create a role alias, which we can reference from the AWSIoT policy 
 2. Click the "Create role alias" button.
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/be4adc9b-2f9a-46a5-872e-dd8fa3c64208)
 
-3. Enter name "iot-s3-access-role-alias". 
+3. Enter name `iot-s3-access-role-alias`.  Note that this name is expected to match the definition of `AWS_S3_ACCESS_ROLE_ALIAS` at [this location](https://github.com/Trellis-Logic/meta-aws-iot-demo/blob/main/recipes-iot/aws-iot-device-client/files/aws-environment.env#L1).  If using a different name, you must also change the reference to `AWS_S3_ACCESS_ROLE_ALIAS` in your image.
+
 4. Under the "Role" option select, `iot-S3-update-images-access-role` we created above.
 ![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/bc654426-e329-451c-9673-b9983a3eb96f)
 
