@@ -10,6 +10,7 @@ Follow these instructions to setup your AWS account and device.
 4. [Create AWS IoT Policies](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Creating-AWS-IoT-Policies).
 5. [Create an AWS IoT Thing](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Create-a-Thing) and configure on your device.
 6. [Create IAM policies for S3 bucket access](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Creating-IAM-Policies-for-S3-bucket-access).
+7. [Create Update Job Content and Templates](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Create-Update-Job-Content-and-Templates).
 
 # Use
 
