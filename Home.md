@@ -17,5 +17,5 @@ Follow these instructions to setup your AWS account and device.
 Once setup is complete, use these pages to test the AWS IoT features:
 
 1. [Create a secure tunnel](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Creating-a-Secure-Tunnel)
-2. [Create an Update Job and Execute](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Create-and-execute-an-update-job)
+2. [Create an Update Job and Execute](https://github.com/Trellis-Logic/meta-aws-iot-demo/wiki/Create-Update-Job-and-Execute)
 
