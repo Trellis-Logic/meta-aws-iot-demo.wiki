@@ -43,5 +43,25 @@ Name the file `update-image-${your-update-file}.json`.
 
 3. Repeat for any update bucket files.
 
+## Create Job Templates
 
+Now that we have job definitions, we can reference them to create and run jobs through AWSIoT through job templates.
 
+1. Go to AWSIoT->Remote Actions->Job Templates
+
+![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/63ea9dd8-fe31-4380-abcf-165129045c1e)
+
+2. Click "Create job template"
+
+![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/dfb81a78-a4de-45ef-ab19-d3d0224c9425)
+
+3. Name the job template `update-image-${your-update-file}`
+
+4. In the job description reference something about the image.
+
+5. In the "S3 URL", select the S3 bucket location where you uploaded the image json file, `${your-project-or-company}-update-jobs/update-image-${your-update-file}.json`
+![image](https://github.com/Trellis-Logic/meta-aws-iot-demo/assets/227565/f66bf886-922d-4955-a392-6dd12c90c6f6)
+
+6. Click "Create Job Template" at the bottom.
+
+7. Repeat for any additional images.
