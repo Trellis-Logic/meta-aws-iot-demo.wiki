@@ -1,4 +1,8 @@
-Follow this flow to configure and use the content of this repo:
+# Overview
+
+See [these slides](https://docs.google.com/presentation/d/1b5A-Z_CO__-zuPcLqHMTnN4zRCitHNRho4dg4VdnsDc/edit?usp=sharing) and [this video recording](https://youtu.be/nTdwPPsSlfs?si=qeylZ0OGFr93l_pr) from the original meetup where this project was discussed.
+
+You can use the flow to configure and use the content of this repo.
 
 # Setup
 
